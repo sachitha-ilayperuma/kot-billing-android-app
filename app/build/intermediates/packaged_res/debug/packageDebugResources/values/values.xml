@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#10B981</color>
+    <color name="background">#FFFFFF</color>
+    <color name="primary">#3B82F6</color>
+    <color name="primary_dark">#2563EB</color>
+    <color name="primary_light">#EBF5FF</color>
+    <color name="splash_background">#000000</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="transparent">#00000000</color>
+    <string name="app_name">Ivy Beach Resort Web App</string>
+    <string name="web_app_url">https://kot-billing-web-app--ivy-beach-resort-web.us-east4.hosted.app/</string>
+    <style name="Theme.KOTBilling" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary</item>
+    </style>
+</resources>

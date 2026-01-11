@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color primary
+color primary_dark
+color primary_light
+color splash_background
+color text_primary
+color text_secondary
+color transparent
+drawable ic_launcher_foreground
+drawable ic_launcher_foreground_full
+drawable ic_launcher_foreground_scaled
+drawable ic_launcher_icon
+drawable icon_circle
+drawable ivy_logo
+id loadingText
+id progressBar
+id splashScreen
+id webView
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string web_app_url
+style Theme.KOTBilling
