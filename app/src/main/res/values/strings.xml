@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Ivy Beach Resort Web App</string>
+    <string name="app_name">Indisch Luxury Villa Web App</string>
     
     <!-- WebView URL -->
-    <string name="web_app_url">https://kot-billing-web-app--ivy-beach-resort-web.us-east4.hosted.app/</string>
+    <string name="web_app_url">https://indisch-srilanka.com/</string>
 </resources>
